@@ -6,7 +6,7 @@ WORKDIR /app
 
 COPY pyproject.toml uv.lock ./
 
-RUN uv sync --locked --no-install-project --no-dev
+RUN uv sync --locked
 
 COPY . .
 
